@@ -1,6 +1,6 @@
 # Lingoria — iOS code samples
 
-> Curated, hand-picked Swift files from **[Lingoria](https://deniz3448.github.io/lingoria)** — an AI-powered language-learning iOS app, currently in TestFlight ahead of App Store launch.
+> Curated, hand-picked Swift files from **[Lingoria](https://deniz3448.github.io/lingoria)** — an AI-powered language-learning iOS app, [live on the App Store](https://apps.apple.com/app/id6769572261).
 
 [![Swift](https://img.shields.io/badge/Swift-6.0-F05138?logo=swift&logoColor=white)](https://swift.org)
 [![iOS](https://img.shields.io/badge/iOS-17%2B-000000?logo=apple&logoColor=white)](https://deniz3448.github.io/lingoria)
